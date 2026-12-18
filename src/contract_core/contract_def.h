@@ -345,7 +345,7 @@
 #define CONTRACT_INDEX LOCQ_CONTRACT_INDEX
 #define CONTRACT_STATE_TYPE LOCQ
 #define CONTRACT_STATE2_TYPE LOCQ2
-#include "contracts/Locq.h"
+#include "contracts/LocQ.h"
 
 #undef CONTRACT_INDEX
 #undef CONTRACT_STATE_TYPE
