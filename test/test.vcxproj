@@ -163,6 +163,9 @@
     <ClCompile Include="contract_qtreat.cpp" />
     <ClCompile Include="contract_qpayhub.cpp" />
     <ClCompile Include="contract_qpump.cpp" />
+    <ClCompile Include="contract_bitedao.cpp" />
+    <ClCompile Include="contract_locq.cpp" />
+    <ClCompile Include="contract_qid.cpp" />
     <ClCompile Include="execution_fees.cpp" />
     <ClCompile Include="stable_computor_index.cpp" />
     <ClCompile Include="file_io.cpp" />

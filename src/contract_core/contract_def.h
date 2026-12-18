@@ -327,6 +327,36 @@
 #define CONTRACT_STATE2_TYPE QPUMP2
 #include "contracts/Qpump.h"
 
+#undef CONTRACT_INDEX
+#undef CONTRACT_STATE_TYPE
+#undef CONTRACT_STATE2_TYPE
+
+#define BITEDAO_CONTRACT_INDEX 32
+#define CONTRACT_INDEX BITEDAO_CONTRACT_INDEX
+#define CONTRACT_STATE_TYPE BITEDAO
+#define CONTRACT_STATE2_TYPE BITEDAO2
+#include "contracts/BiteDao.h"
+
+#undef CONTRACT_INDEX
+#undef CONTRACT_STATE_TYPE
+#undef CONTRACT_STATE2_TYPE
+
+#define LOCQ_CONTRACT_INDEX 33
+#define CONTRACT_INDEX LOCQ_CONTRACT_INDEX
+#define CONTRACT_STATE_TYPE LOCQ
+#define CONTRACT_STATE2_TYPE LOCQ2
+#include "contracts/Locq.h"
+
+#undef CONTRACT_INDEX
+#undef CONTRACT_STATE_TYPE
+#undef CONTRACT_STATE2_TYPE
+
+#define QID_CONTRACT_INDEX 34
+#define CONTRACT_INDEX QID_CONTRACT_INDEX
+#define CONTRACT_STATE_TYPE QID
+#define CONTRACT_STATE2_TYPE QID2
+#include "contracts/Qid.h"
+
 // new contracts should be added above this line
 
 #ifdef INCLUDE_CONTRACT_TEST_EXAMPLES
@@ -445,6 +475,9 @@ constexpr struct ContractDescription
     {"QPAYHUB", 231, 10000, sizeof(QPAYHUB::StateData)}, // proposal in epoch 229, IPO in 230, construction and first use in 231
     {"QTREAT", 233, 10000, sizeof(QTREAT::StateData)}, // proposal in epoch 231, IPO in 232, construction and first use in 233
     {"QPUMP", 238, 10000, sizeof(QPUMP::StateData)}, // proposal in epoch 236, IPO in 237, construction and first use in 238
+    {"BITEDAO", 246, 10000, sizeof(BITEDAO::StateData)}, // placeholder epochs: proposal in epoch 244, IPO in 245, construction and first use in 246
+    {"LOCQ", 248, 10000, sizeof(LOCQ::StateData)}, // placeholder epochs: proposal in epoch 246, IPO in 247, construction and first use in 248
+    {"QID", 250, 10000, sizeof(QID::StateData)}, // placeholder epochs: proposal in epoch 248, IPO in 249, construction and first use in 250
     // new contracts should be added above this line
 #ifdef INCLUDE_CONTRACT_TEST_EXAMPLES
     {"TESTEXA", 138, 10000, sizeof(TESTEXA::StateData)},
@@ -580,6 +613,9 @@ static void initializeContracts()
     REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(QPAYHUB);
     REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(QTREAT);
     REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(QPUMP);
+    REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(BITEDAO);
+    REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(LOCQ);
+    REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(QID);
     // new contracts should be added above this line
 #ifdef INCLUDE_CONTRACT_TEST_EXAMPLES
     REGISTER_CONTRACT_FUNCTIONS_AND_PROCEDURES(TESTEXA);
